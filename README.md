@@ -16,7 +16,7 @@ MySQL 9.x버전부터 추가된 `VECTOR` type을 활용하여 하나의 DB로 RA
 ---
 ## Project Structure
 ```
-langgraph-mysql-rag-lab/
+mysql-rag-pipeline-lab/
 ├── data/               # test용 RAW data
 ├── model/              # Finetuning한 모델
 ├── noteboooks/         # Colab에서 실행할 .ipynb 파일들
